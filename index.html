@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Agro Forte, Futuro Sustentável</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+</head>
+<body>
+
+<!-- HERO -->
+
+<header class="hero">
+    <div class="overlay"></div>
+
+    <div class="hero-content">
+        <h1>🌱 Agro Forte, Futuro Sustentável</h1>
+        <p>
+            Equilíbrio entre Produção e Meio Ambiente através dos
+            Sistemas Agroflorestais.
+        </p>
+
+        <a href="#saf" class="btn">
+            Explorar Projeto
+        </a>
+    </div>
+</header>
+
+<!-- MENU -->
+
+<nav class="navbar">
+    <ul>
+        <li><a href="#saf">SAF</a></li>
+        <li><a href="#beneficios">Benefícios</a></li>
+        <li><a href="#comparacao">Comparação</a></li>
+        <li><a href="#simulador">Simulação</a></li>
+        <li><a href="#quiz">Quiz</a></li>
+    </ul>
+</nav>
+
+<!-- O QUE É SAF -->
+
+<section id="saf" class="section">
+    <h2>🌳 O que é um Sistema Agroflorestal?</h2>
+
+    <p>
+        O Sistema Agroflorestal (SAF) integra árvores,
+        culturas agrícolas e, em alguns casos, animais
+        em uma mesma área produtiva.
+    </p>
+
+    <p>
+        Essa técnica promove maior biodiversidade,
+        conservação do solo, retenção de água e aumento
+        da produtividade ao longo do tempo.
+    </p>
+
+</section>
+
+<!-- BENEFÍCIOS -->
+
+<section id="beneficios" class="section green">
+
+    <h2>Benefícios dos Sistemas Agroflorestais</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <i class="fa-solid fa-coins"></i>
+            <h3>Econômicos</h3>
+            <p>
+                Diversificação de renda e aumento da produtividade.
+            </p>
+        </div>
+
+        <div class="card">
+            <i class="fa-solid fa-leaf"></i>
+            <h3>Ambientais</h3>
+            <p>
+                Conservação da biodiversidade e captura de carbono.
+            </p>
+        </div>
+
+        <div class="card">
+            <i class="fa-solid fa-users"></i>
+            <h3>Sociais</h3>
+            <p>
+                Geração de empregos e fortalecimento da agricultura familiar.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- COMPARAÇÃO -->
+
+<section id="comparacao" class="section">
+
+    <h2>Comparação de Sistemas</h2>
+
+    <div class="comparison">
+
+        <div class="comparison-box convencional">
+            <h3>Agricultura Convencional</h3>
+
+            <ul>
+                <li>Menor biodiversidade</li>
+                <li>Maior erosão</li>
+                <li>Menor retenção de água</li>
+                <li>Dependência de insumos</li>
+            </ul>
+        </div>
+
+        <div class="comparison-box saf">
+            <h3>Sistema Agroflorestal</h3>
+
+            <ul>
+                <li>Alta biodiversidade</li>
+                <li>Solo protegido</li>
+                <li>Maior infiltração de água</li>
+                <li>Produção sustentável</li>
+            </ul>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ESTATÍSTICAS -->
+
+<section class="section green">
+
+    <h2>Indicadores Sustentáveis</h2>
+
+    <div class="stats">
+
+        <div class="stat">
+            <h3 class="counter" data-target="85">0</h3>
+            <p>Redução da erosão (%)</p>
+        </div>
+
+        <div class="stat">
+            <h3 class="counter" data-target="60">0</h3>
+            <p>Mais biodiversidade (%)</p>
+        </div>
+
+        <div class="stat">
+            <h3 class="counter" data-target="40">0</h3>
+            <p>Aumento da produtividade (%)</p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- SIMULADOR -->
+
+<section id="simulador" class="section">
+
+    <h2>🚜 Fazenda do Futuro</h2>
+
+    <p>
+        Movimente o controle para visualizar a evolução
+        de um Sistema Agroflorestal.
+    </p>
+
+    <input
+        type="range"
+        min="0"
+        max="20"
+        value="0"
+        id="yearSlider"
+    >
+
+    <h3 id="yearDisplay">
+        Ano: 0
+    </h3>
+
+    <div class="simulation-results">
+
+        <div>
+            🌾 Produção:
+            <span id="producao">10</span>
+        </div>
+
+        <div>
+            🌳 Árvores:
+            <span id="arvores">5</span>
+        </div>
+
+        <div>
+            🐦 Biodiversidade:
+            <span id="bio">15</span>
+        </div>
+
+        <div>
+            🌍 Carbono:
+            <span id="carbono">3</span>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- GRÁFICO -->
+
+<section class="section green">
+
+    <h2>Captura de Carbono</h2>
+
+    <canvas id="carbonChart"></canvas>
+
+</section>
+
+<!-- TIMELINE -->
+
+<section class="section">
+
+    <h2>Evolução da Agricultura Sustentável</h2>
+
+    <div class="timeline">
+
+        <div class="timeline-item">
+            1950 - Intensificação agrícola
+        </div>
+
+        <div class="timeline-item">
+            1980 - Debates ambientais
+        </div>
+
+        <div class="timeline-item">
+            2000 - Crescimento dos SAFs
+        </div>
+
+        <div class="timeline-item">
+            2025 - Agricultura regenerativa
+        </div>
+
+        <div class="timeline-item">
+            Futuro - Produção sustentável
+        </div>
+
+    </div>
+
+</section>
+
+<!-- PRESERVAÇÃO -->
+
+<section class="section green">
+
+    <h2>Preservação Ambiental</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            💧
+            <h3>Água</h3>
+            <p>Proteção das nascentes.</p>
+        </div>
+
+        <div class="card">
+            🌱
+            <h3>Solo</h3>
+            <p>Controle da erosão.</p>
+        </div>
+
+        <div class="card">
+            🐝
+            <h3>Biodiversidade</h3>
+            <p>Habitat para espécies.</p>
+        </div>
+
+        <div class="card">
+            🌍
+            <h3>Carbono</h3>
+            <p>Mitigação climática.</p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- GALERIA -->
+
+<section class="section">
+
+    <h2>Galeria Agroflorestal</h2>
+
+    <div class="gallery">
+
+        <img src="https://images.unsplash.com/photo-1501004318641-b39e6451bec6?w=600">
+        <img src="https://images.unsplash.com/photo-1464226184884-fa280b87c399?w=600">
+        <img src="https://images.unsplash.com/photo-1500937386664-56d1dfef3854?w=600">
+        <img src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=600">
+
+    </div>
+
+</section>
+
+<!-- QUIZ -->
+
+<section id="quiz" class="section green">
+
+    <h2>Quiz Sustentável</h2>
+
+    <p>
+        O principal benefício dos Sistemas Agroflorestais é:
+    </p>
+
+    <button onclick="checkQuiz(1)">
+        Aumentar a biodiversidade
+    </button>
+
+    <button onclick="checkQuiz(0)">
+        Aumentar a erosão
+    </button>
+
+    <button onclick="checkQuiz(0)">
+        Reduzir árvores
+    </button>
+
+    <p id="quizResult"></p>
+
+</section>
+
+<!-- CALCULADORA -->
+
+<section class="section">
+
+    <h2>Calculadora Ambiental</h2>
+
+    <p>Quantidade de árvores plantadas:</p>
+
+    <input
+        type="number"
+        id="trees"
+        placeholder="Digite"
+    >
+
+    <button onclick="calculateImpact()">
+        Calcular
+    </button>
+
+    <h3 id="impactResult"></h3>
+
+</section>
+
+<!-- MAPA CONCEITUAL -->
+
+<section class="section green">
+
+    <h2>Mapa Conceitual</h2>
+
+    <div class="mapa">
+
+        <div class="node">SAF</div>
+        <div class="node">Solo</div>
+        <div class="node">Água</div>
+        <div class="node">Biodiversidade</div>
+        <div class="node">Produção</div>
+
+    </div>
+
+</section>
+
+<!-- RODAPÉ -->
+
+<footer>
+
+    <h3>
+        Projeto Agrinho 2026
+    </h3>
+
+    <p>
+        Agro Forte, Futuro Sustentável:
+        Equilíbrio entre Produção e Meio Ambiente
+    </p>
+
+    <p>
+        Desenvolvido por Gabrielly Maria Vieira
+    </p>
+
+</footer>
+
+</body>
+</html>
